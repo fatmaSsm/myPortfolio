@@ -56,11 +56,9 @@ Some parts of this portfolio are experimental by design — I enjoy exploring id
 
 ## 📬 Contact
 
-Feel free to reach out or explore my work:
+Fatma Susam 
 
-- GitHub: [fatmaSsm](https://github.com/fatmassm)
+[![GitHub](https://img.shields.io/badge/GitHub-fatmaSsm-181717?style=for-the-badge&logo=github)](https://github.com/fatmaSsm)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/fatma-susam/)
 
 ---
-
-## 👩‍💻 Author
-* **Fatma Susam** - [@fatmaSsm](https://github.com/fatmaSsm)
