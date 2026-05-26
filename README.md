@@ -63,4 +63,4 @@ Feel free to reach out or explore my work:
 ---
 
 ## 👩‍💻 Author
-- fatmaSsm
+* **Fatma Susam** - [@fatmaSsm](https://github.com/fatmaSsm)
