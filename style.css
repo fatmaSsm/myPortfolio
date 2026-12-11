@@ -2115,3 +2115,16 @@ body.nav-open .nav-scrim {
 @media (pointer: coarse) {
   #nbCard { touch-action: none; } /* kartın içinde drag çalışsın */
 }
+
+/* BEGIN PORTFOLIO SKILLS PROJECTS UPDATE */
+#skills .skill-inner img { object-fit: contain; }
+#skills .skill-card.skill-added .meter { visibility: visible; }
+#skills .skill-card.skill-added .meter i { display: block; width: var(--skill-level, 0%); }
+#projects .project-card { display: flex; flex-direction: column; min-width: 0; }
+#projects .project-meta { margin-top: auto; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding-top: 10px; }
+#projects .project-tag { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+#projects .project-link { display: inline-flex; align-items: center; gap: 8px; color: #d8b4fe; text-decoration: none; font-size: .85rem; font-weight: 600; line-height: 1.5; }
+#projects .project-link img { width: 16px; height: 16px; flex-shrink: 0; }
+#projects .project-link:hover { color: #fff; text-decoration: underline; }
+#projects .project-link:focus-visible { outline: 2px solid #d8b4fe; outline-offset: 4px; border-radius: 3px; }
+/* END PORTFOLIO SKILLS PROJECTS UPDATE */
